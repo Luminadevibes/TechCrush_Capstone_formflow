@@ -1,0 +1,36 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FormFlow | Submit a Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="container">
+        <h1>FormFlow</h1>
+        <p>Simple, secure form submissions.</p>
+
+        <form id="submissionForm">
+            <label for="name">Full name</label>
+            <input id="name" type="text" required>
+
+            <label for="email">Email address</label>
+            <input id="email" type="email" required>
+
+            <label for="message">Message</label>
+            <textarea id="message" required></textarea>
+
+            <button type="submit">Submit Form</button>
+        </form>
+
+        <p id="status"></p>
+
+        <h2>Submitted Forms</h2>
+        <div id="submissions"></div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
